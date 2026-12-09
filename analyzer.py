@@ -9,3 +9,8 @@
 # 5. Print any user with 5 or more failures as suspicious
 
 print ("Log analyzer starting")
+
+with open ("sample_log.txt") as log_file:
+    for line in log_file:
+        if "FAILED" in line:
+            print(line.strip())
