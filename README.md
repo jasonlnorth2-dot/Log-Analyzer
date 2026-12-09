@@ -28,7 +28,7 @@ ALERT: admin had 6 failed logins
 - How to use python to use "If" to find FAILED line and used .split to pull out the username while also using a dictionary to count the number of failed attempts.
 - python is case sensitive so Sample_log.txt caused me to get and (FileNotFoundError) so when I adjusted it to sample_log.txt the command was executed
 - Also how to read Error messages: Print vs print (name error), forgetting failed_counts = {} (name error), using = where it didn't belong (syntax error).
-- Many failed logins in such a small amount of time can me someone is trying to spam passwords to gain unauthorized access to someones account.
+- Many failed logins in such a small amount of time can mean someone is trying to spam passwords to gain unauthorized access to someones account.
 - How to use Git and Github to write a code in code space, while also updating my progress of my codes completions through source controls and making sure they sync. Also learned the process of code writing workflow.
 
 ## Future improvements
